@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T00:00:53Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "Chronically activated microglia restrict the reactivation of latent viral infection at the expense of neuronal synaptic connectivity",
+        "description": "Keeping a dormant brain virus in check may come at a cost. In mice, the brain’s immune cells stay on alert to control the infection, but the ongoing defense also damages connections between brain cells, making learning and remembering more difficult.",
+        "url": "https://www.nature.com/articles/s41593-026-02508-5",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "Keeping a dormant brain virus in check may come at a cost. In mice, the brain’s immune cells stay on"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Biologists are learning to love quantum computers. Here’s why",
+        "description": "Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
+        "url": "https://www.nature.com/articles/d41586-026-03882-7",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "Quantum computing is starting to assist developments in the life sciences — and might even have foun"
+      },
+      {
+        "source": "Nature.com",
+        "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+        "description": "Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
+        "url": "https://www.nature.com/articles/d41586-026-03898-z",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, anal"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response",
+        "description": "HRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences that integrates multiple variant classes to improve prediction of homologous recombination deficiency and platinum therapy response.",
+        "url": "https://www.nature.com/articles/s41588-026-02861-y",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "HRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences th"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Advancing handwritten mathematical expression recognition using graph neural networks and tree-aware transformation",
+        "description": "Scientific Reports - Advancing handwritten mathematical expression recognition using graph neural networks and tree-aware transformation",
+        "url": "https://www.nature.com/articles/s41598-026-79928-7.pdf",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "Scientific Reports - Advancing handwritten mathematical expression recognition using graph neural ne"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
+        "description": "Electrically fuelled dissipative self-assembly of redox-active nanoparticles generates a neuromorphic material with structural plasticity, enabling memory, habituation and processing of information stored in pulse sequences.",
+        "url": "https://www.nature.com/articles/s41565-026-02333-8",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "Electrically fuelled dissipative self-assembly of redox-active nanoparticles generates a neuromorphi"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Fisheries are smarter — but will they be sustainable?",
+        "description": "Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+        "url": "https://www.nature.com/articles/d41586-026-03886-3",
+        "published_at": "2026-11-30T00:00:00Z",
+        "summary": "Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climat"
+      },
+      {
+        "source": "Skepticalscience.com",
+        "title": "Why US permitting reform is critical for the climate",
+        "description": "Dana Nuccitelli is Research Manager for the nonprofit Citizens' Climate Lobby, which has advocated for permitting reform in the U.S. since 2022, and for the Bipartisan American Affordability and Jobs Act in 2026. This post is a data-based assessment of the im…",
+        "url": "https://skepticalscience.com/baaja-permitting-reform.html",
+        "published_at": "2026-11-29T23:24:25Z",
+        "summary": "Dana Nuccitelli is Research Manager for the nonprofit Citizens' Climate Lobby, which has advocated f"
+      },
+      {
+        "source": "CNBC",
+        "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "published_at": "2026-11-29T23:03:44Z",
+        "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading "
+      },
+      {
+        "source": "The Times of India",
+        "title": "Sarvam AI's tn-parameter model may cost up to $200 million",
+        "description": "BENGALURU: Homegrown artificial intelligence (AI) startup Sarvam expects its upcoming trillion-parameter model to cost between $150 million and $200",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
+        "published_at": "2026-11-29T22:10:05Z",
+        "summary": "BENGALURU: Homegrown artificial intelligence (AI) startup Sarvam expects its upcoming trillion-param"
+      }
+    ],
+    "community": []
+  },
+  "papers": [
+    {
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "authors": [
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner"
+      ],
+      "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+      "url": "http://arxiv.org/abs/2611.37957v1",
+      "published": "2026-11-27",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often inco"
+    },
+    {
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "authors": [
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You"
+      ],
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
+      "url": "http://arxiv.org/abs/2611.37955v1",
+      "published": "2026-11-27",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move thi"
+    },
+    {
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "authors": [
+        "Manush Sanchela",
+        "Pritam Anand"
+      ],
+      "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how often, and how severely, PIs fail within operating windows. Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism to improve local calibration. We derive theoretical results showing that, under abrupt changes in the data distribution, LACI applies a stronger corrective update than ACI and hence can improve the calibration within operational local window. Extensive experiments on nine real-world energy datasets show that LACI improves the local calibration of ACI and its variants, along with a case study that shows that this improvement translates into lower operational costs in energy application.",
+      "url": "http://arxiv.org/abs/2611.37953v1",
+      "published": "2026-11-27",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware d"
+    },
+    {
+      "title": "Native Position Reindexing for Sparse Attention",
+      "authors": [
+        "Lei Zhu",
+        "Zexuan Qiu",
+        "Zhiwei Li"
+      ],
+      "abstract": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points ($74.10 \\to 80.24$) and 4.40 HELMET points ($42.97 \\to 47.37$). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.",
+      "url": "http://arxiv.org/abs/2611.37952v1",
+      "published": "2026-11-27",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attentio"
+    },
+    {
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao"
+      ],
+      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.",
+      "url": "http://arxiv.org/abs/2611.37948v1",
+      "published": "2026-11-27",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models,"
+    }
+  ],
+  "github_repos": [
+    {
+      "name": "obra/superpowers",
+      "stars": 330779,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 911
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 213750,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 794
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "stars": 78209,
+      "language": "Python",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars_today": 763
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "stars": 19413,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars_today": 741
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "stars": 68807,
+      "language": "Python",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "stars_today": 723
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "downloads": 242000,
+      "likes": 6940,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English "
+    },
+    {
+      "rank": 2,
+      "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "downloads": 659000,
+      "likes": 1000,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "description": "A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+    },
+    {
+      "rank": 3,
+      "name": "SulphurAI/Sulphur-3",
+      "downloads": 967000,
+      "likes": 1580,
+      "task": "N/A",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "description": "An uncensored video generation model based on MiniMax H3."
+    },
+    {
+      "rank": 4,
+      "name": "unsloth/Inkling-2-Mini-GGUF",
+      "downloads": 4250000,
+      "likes": 1820,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "description": "Read our How to Run Inkling-2-Mini Guide"
+    },
+    {
+      "rank": 5,
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "downloads": 2960,
+      "likes": 510,
+      "task": "Image-to-Image",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "description": "A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4"
+    }
+  ],
+  "youtube_videos": [],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Hugging Face",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published_at": "2026-11-30T22:15:02Z",
+      "summary": ""
+    },
+    {
+      "source": "Google AI",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published_at": "2026-11-30T17:00:00Z",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "published_at": "2026-11-30T16:17:39Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01Z",
+      "summary": ""
+    },
+    {
+      "source": "Google AI",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published_at": "2026-11-30T15:00:00Z",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published_at": "2026-11-30T13:56:10Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published_at": "2026-11-30T11:16:32Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published_at": "2026-11-30T08:00:00Z",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+    },
+    {
+      "source": "OpenAI",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+    }
+  ]
+}
