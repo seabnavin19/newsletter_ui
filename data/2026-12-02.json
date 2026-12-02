@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:01:01Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
+        "description": "When analyzing electrophysiology data, spikes are sorted into different units based on waveforms, but this process can lead to oversplitting. SLAy corrects these errors using similar strategies as human curators would.",
+        "url": "https://www.nature.com/articles/s41592-026-03311-7",
+        "published_at": "2026-12-01T00:00:00Z",
+        "summary": "When analyzing electrophysiology data, spikes are sorted into different units based on waveforms, bu"
+      },
+      {
+        "source": "Variety",
+        "title": "AI Dominates Asia TV Forum 2026 Program as Angel, YouTube and CJ ENM Executives Head to Singapore",
+        "description": "Artificial intelligence will run through much of the conference lineup at this year’s Asia TV Forum & Market (ATF), which takes place Dec. 1–4 at Singapore’s Marina Bay Sands. Sessions will cover AI-native studios, likeness rights, library licensing and data-…",
+        "url": "https://variety.com/2026/tv/markets-festivals/ai-asia-tv-forum-2026-program-angel-youtube-cj-enm-1236959196/",
+        "published_at": "2026-12-01T00:00:00Z",
+        "summary": "Artificial intelligence will run through much of the conference lineup at this year’s Asia TV Forum "
+      },
+      {
+        "source": "Nature.com",
+        "title": "AI-designed molecules look impressive. How often do they work?",
+        "description": "The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.",
+        "url": "https://www.nature.com/articles/d41586-026-03887-2",
+        "published_at": "2026-12-01T00:00:00Z",
+        "summary": "The gap between computational prediction and how a molecule functions in a living system needs bette"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Brain cells for hire: scientists are using computers that run on human neurons",
+        "description": "Commercial hardware are making it easier for scientists to work on biocomputers.",
+        "url": "https://www.nature.com/articles/d41586-026-03514-0",
+        "published_at": "2026-12-01T00:00:00Z",
+        "summary": "Commercial hardware are making it easier for scientists to work on biocomputers."
+      },
+      {
+        "source": "Biztoc.com",
+        "title": "Anthropic delays the training of its latest AI model over safety concerns",
+        "description": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards, company CEO Dario Amodei said Monday.",
+        "url": "https://biztoc.com/x/23ab073605338b27",
+        "published_at": "2026-11-30T23:59:56Z",
+        "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks"
+      },
+      {
+        "source": "CNBC",
+        "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+        "description": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+        "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+        "published_at": "2026-11-30T23:27:29Z",
+        "summary": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday."
+      },
+      {
+        "source": "Abcnews.com",
+        "title": "Anthropic delays the training of its latest AI model over safety concerns",
+        "description": "Anthropic CEO Dario Amodei said the company is delaying the training of its latest artificial intelligence model",
+        "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414",
+        "published_at": "2026-11-30T23:26:37Z",
+        "summary": "Anthropic CEO Dario Amodei said the company is delaying the training of its latest artificial intell"
+      },
+      {
+        "source": "Pypi.org",
+        "title": "best-ai-humanizer added to PyPI",
+        "description": "Best AI Humanizer (December 2026): 24 Tools Tested Across 600 Documents vs Turnitin v4.11, Pangram 4.1, GPTZero 5.0b & Claude Watermarks",
+        "url": "https://pypi.org/project/best-ai-humanizer/",
+        "published_at": "2026-11-30T23:17:55Z",
+        "summary": "Best AI Humanizer (December 2026): 24 Tools Tested Across 600 Documents vs Turnitin v4.11, Pangram 4"
+      },
+      {
+        "source": "CNBC",
+        "title": "CNBC's The China Connection newsletter: World after Nvidia",
+        "description": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
+        "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+        "published_at": "2026-11-30T23:00:01Z",
+        "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-suffi"
+      },
+      {
+        "source": "New York Post",
+        "title": "Chinese state-owned bank bought over $270M in ‘computer equipment’ from licensed Nvidia chip buyer — possible evasion of export controls",
+        "description": "Emily de La Bruyère, a senior fellow at Foundation for Defense of Democracies, told The Post that the purchase appears to be \"100%\" designed as a scheme to evade export controls.",
+        "url": "https://nypost.com/2026/11/30/us-news/chinese-state-owned-bank-bought-over-270m-in-computer-equipment-from-licensed-nvidia-chip-buyer-in-possible-evasion-of-export-controls/",
+        "published_at": "2026-11-30T22:50:04Z",
+        "summary": "Emily de La Bruyère, a senior fellow at Foundation for Defense of Democracies, told The Post that th"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "obra/superpowers",
+      "stars": 330560,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 1022
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "stars": 77149,
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars_today": 897
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 214509,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 814
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "stars": 20179,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars_today": 799
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "stars": 78919,
+      "language": "Python",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars_today": 757
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "downloads": 265000,
+      "likes": 7160,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English "
+    },
+    {
+      "rank": 2,
+      "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "downloads": 793000,
+      "likes": 1140,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "description": "A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+    },
+    {
+      "rank": 3,
+      "name": "baidu/Unlimited-SVG",
+      "downloads": 206,
+      "likes": 770,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon-FMR/Ergo",
+      "downloads": 41,
+      "likes": 612,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "description": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks wh"
+    },
+    {
+      "rank": 5,
+      "name": "SulphurAI/Sulphur-3",
+      "downloads": 1030000,
+      "likes": 1640,
+      "task": "N/A",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "description": "An uncensored video generation model based on MiniMax H3."
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "Ivy League school rocked by ‘messy’ AI scandal",
+      "channel": "CNN",
+      "url": "https://www.youtube.com/watch?v=zvyhE9IJUAI",
+      "published_at": "2026-11-30T17:30:00Z"
+    },
+    {
+      "title": "Claude 6 DELAYED?! Qwen 4 35B, Grok 4.8 Preview, Google’s AI Takeover &amp; Opus 5.6 Nerf! AI NEWS",
+      "channel": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=ZlJ_oq47eXg",
+      "published_at": "2026-12-01T07:15:37Z"
+    },
+    {
+      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+      "channel": "IBM Technology",
+      "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+      "published_at": "2026-11-30T12:00:21Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Google DeepMind",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published_at": "2026-12-01T17:01:46Z",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published_at": "2026-12-01T16:58:29Z",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00Z",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "2026-12-01T15:56:55Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26Z",
+      "summary": ""
+    }
+  ]
+}
