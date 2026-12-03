@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:01:03Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "Consequences of molecularly induced reactive astrogliosis in vivo",
+        "description": "Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to&nbsp;cause molecular, cellular and behavioural changes commonly obs…",
+        "url": "https://www.nature.com/articles/s41586-026-11316-7",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system wit"
+      },
+      {
+        "source": "Nature.com",
+        "title": "A cortical basis for perception of internal gut sensations",
+        "description": "A quantitative framework for studying internal perception establishes a neural basis for perception of internal sensation.",
+        "url": "https://www.nature.com/articles/s41586-026-11340-7",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "A quantitative framework for studying internal perception establishes a neural basis for perception "
+      },
+      {
+        "source": "Edsurge.com",
+        "title": "Beyond the Game: How Two Early Childhood Teachers Made Classroom Tech Creative",
+        "description": "Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — and found their own confidence growing along the way.",
+        "url": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — a"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Preprints are surging: how will science deal with the deluge?",
+        "description": "Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+        "url": "https://www.nature.com/articles/d41586-026-03881-8",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Some researchers argue that unreviewed manuscripts posted online are the future of science."
+      },
+      {
+        "source": "Nature.com",
+        "title": "Biotic facilitation drives forest expansion in a Congo Basin rainforest–savanna mosaic",
+        "description": "Quantification of fine-scale and large-scale biotic and abiotic factors reveals how their interactions drive rainforest expansion into savannas in a Congo Basin&nbsp;national park.",
+        "url": "https://www.nature.com/articles/s41586-026-11347-0",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Quantification of fine-scale and large-scale biotic and abiotic factors reveals how their interactio"
+      },
+      {
+        "source": "Redhat.com",
+        "title": "Why Governed Automation Is the Prerequisite for Enterprise AI: Red Hat Named a Leader in the Q4 2026 Forrester Wave™",
+        "description": "Across every industry, C-suite leaders are balancing a mandate: modernize complex hybrid infrastructure, eliminate operational bottlenecks, and turn artificial intelligence investments into measurable bottom-line value—all without sacrificing security, compli…",
+        "url": "https://www.redhat.com/en/blog/why-governed-automation-prerequisite-enterprise-ai-red-hat-named-leader-q4-2026-forrester-wavetm",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Across every industry, C-suite leaders are balancing a mandate: modernize complex hybrid infrastruct"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Towards large-scale genome editing",
+        "description": "Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, replacement and reconstruction without double-strand breaks, expanding mutation-agnostic therapies, structural gene restoration and virus-independent cell engineering.",
+        "url": "https://www.nature.com/articles/s41586-026-11306-9",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, replacement and reco"
+      },
+      {
+        "source": "Nature.com",
+        "title": "The strong but breakable biomechanical design of the avian eggshell",
+        "description": "Experiments using emu eggs demonstrate that the architecture of the avian eggshell balances structural integrity and controlled fracture through coordinated interactions between the calcified shell and the shell membrane, thereby resisting external failure wh…",
+        "url": "https://www.nature.com/articles/s41586-026-11323-8",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Experiments using emu eggs demonstrate that the architecture of the avian eggshell balances structur"
+      },
+      {
+        "source": "Thefreedomfrequency.org",
+        "title": "The H-1B Visa Isn’t Just Immigration Policy. It’s Technology Policy, Too",
+        "description": "Data show the visas increase productivity and benefit whole industries. Restricting entry puts that growth at risk.",
+        "url": "https://www.thefreedomfrequency.org/p/the-h-1b-visa-isnt-just-immigration",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Data show the visas increase productivity and benefit whole industries. Restricting entry puts that "
+      },
+      {
+        "source": "Nature.com",
+        "title": "Artificial intelligence and the future of public opinion research",
+        "description": "Generative artificial intelligence is reshaping survey research by creating both risks and opportunities across survey design, implementation and analysis, and its responsible integration depends on transparency and disclosure standards that support credibili…",
+        "url": "https://www.nature.com/articles/s41586-026-11396-5",
+        "published_at": "2026-12-02T00:00:00Z",
+        "summary": "Generative artificial intelligence is reshaping survey research by creating both risks and opportuni"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "obra/superpowers",
+      "stars": 331416,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 973
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 215386,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 839
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "stars": 77875,
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars_today": 809
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "stars": 20959,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars_today": 790
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "stars": 79562,
+      "language": "Python",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars_today": 693
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Amazon-FMR/Ergo",
+      "downloads": 3040,
+      "likes": 1590,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "description": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks wh"
+    },
+    {
+      "rank": 2,
+      "name": "baidu/Unlimited-SVG",
+      "downloads": 5610,
+      "likes": 1330,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive"
+    },
+    {
+      "rank": 3,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "downloads": 287000,
+      "likes": 3890,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English "
+    },
+    {
+      "rank": 4,
+      "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "downloads": 881000,
+      "likes": 1070,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "description": "A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+    },
+    {
+      "rank": 5,
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "downloads": 5450,
+      "likes": 560,
+      "task": "Image-to-Image",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "description": "A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4"
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;",
+      "channel": "The Diary Of A CEO Clips",
+      "url": "https://www.youtube.com/watch?v=ivRHfOZ6soM",
+      "published_at": "2026-12-01T19:00:39Z"
+    },
+    {
+      "title": "GATE 2027 Machine Learning One Shot | Unsupervised Learning and Dimensionality Reduction| Revision",
+      "channel": "GeeksforGeeks GATE",
+      "url": "https://www.youtube.com/watch?v=shJm6uR3Chc",
+      "published_at": "2026-12-02T06:05:40Z"
+    },
+    {
+      "title": "Don&#39;t Enter 2027 Without Learning AI! | Gen AI Engineering 2.0",
+      "channel": "College Wallah",
+      "url": "https://www.youtube.com/watch?v=cJ0ztjCWFB0",
+      "published_at": "2026-12-02T12:37:02Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_at": "2026-12-02T20:00:00Z",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published_at": "2026-12-02T15:59:23Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published_at": "2026-12-02T15:06:47Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published_at": "2026-12-02T01:05:00Z",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": ""
+    }
+  ]
+}
