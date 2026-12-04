@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:01:46Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "DealAgent: an agentic AI framework for deal optimization in recommender systems",
+        "description": "Scientific Reports - DealAgent: an agentic AI framework for deal optimization in recommender systems",
+        "url": "https://www.nature.com/articles/s41598-026-82871-2.pdf",
+        "published_at": "2026-12-03T00:00:00Z",
+        "summary": "Scientific Reports - DealAgent: an agentic AI framework for deal optimization in recommender systems"
+      },
+      {
+        "source": "Researchbuzz.me",
+        "title": "Contest Slopnamis, Data Centers In Spaaaaaace, High-Rise Data Centers, More: ResearchBuzz AI Update, December 2, 2026",
+        "description": "AI PROBLEMS Boing Boing: Atari Homebrew Awards canceled under deluge of vibe-coded entries. \"If it's technically amazing that LLMs can code Atari VCS games and allow anyone to realize their dream retrogame, the purpose of the Atari Homebrew Awards is to recog…",
+        "url": "https://researchbuzz.me/2026/12/02/contest-slopnamis-data-centers-in-spaaaaaace-high-rise-data-centers-more-researchbuzz-ai-update-december-2-2026/",
+        "published_at": "2026-12-02T23:13:13Z",
+        "summary": "AI PROBLEMS Boing Boing: Atari Homebrew Awards canceled under deluge of vibe-coded entries. \"If it's"
+      },
+      {
+        "source": "New York Post",
+        "title": "China’s tech giants look to ditch Nvidia chips in wake of US restrictions: report",
+        "description": "Tencent, Alibaba and ByteDance are shifting portions of their 2027 budgets away from Nvidia chips and computing services and toward homegrown alternatives",
+        "url": "https://nypost.com/2026/12/02/business/chinas-tech-giants-look-to-ditch-nvidia-chips-in-wake-of-us-restrictions-report/",
+        "published_at": "2026-12-02T23:06:02Z",
+        "summary": "Tencent, Alibaba and ByteDance are shifting portions of their 2027 budgets away from Nvidia chips an"
+      },
+      {
+        "source": "Crikey",
+        "title": "AI is remaking journalism in its own image",
+        "description": "The tools reshaping the news are built to serve shareholder value, not readers. That should worry everyone who still pays for journalism.\nThe post AI is remaking journalism in its own image appeared first on Crikey.",
+        "url": "https://www.crikey.com.au/2026/12/03/ai-journalism-news-media-pink-slop/",
+        "published_at": "2026-12-02T23:05:54Z",
+        "summary": "The tools reshaping the news are built to serve shareholder value, not readers. That should worry ev"
+      },
+      {
+        "source": "The Conversation Africa",
+        "title": "A large new data centre in the heart of the Amazon rainforest speaks to ongoing extractivist pressure on Brazil",
+        "description": "The new data centre will use as much energy as a small city and use 600 million litres of water per year – without providing any scientific or technological benefits to Brazil",
+        "url": "https://theconversation.com/a-large-new-data-centre-in-the-heart-of-the-amazon-rainforest-speaks-to-ongoing-extractivist-pressure-on-brazil-297719",
+        "published_at": "2026-12-02T22:58:19Z",
+        "summary": "The new data centre will use as much energy as a small city and use 600 million litres of water per "
+      },
+      {
+        "source": "Digital Journal",
+        "title": "Will access to artificial intelligence become a human right?",
+        "description": "From Internet access to algorithmic equality: the emerging debate over AI as a fundamental entitlement - a human right?\nThe post Will access to artificial intelligence become a human right? appeared first on Digital Journal.",
+        "url": "https://www.digitaljournal.com/article/will-access-to-artificial-intelligence-become-a-human-right/",
+        "published_at": "2026-12-02T22:17:10Z",
+        "summary": "From Internet access to algorithmic equality: the emerging debate over AI as a fundamental entitleme"
+      },
+      {
+        "source": "STAT",
+        "title": "Ultra-processed food definition a win for RFK Jr.'s MAHA movement",
+        "description": "The Trump administration unveils ultra-processed food standards, a major goal of RFK Jr.'s MAHA — though reflecting compromise with industry.",
+        "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/",
+        "published_at": "2026-12-02T22:16:02Z",
+        "summary": "The Trump administration unveils ultra-processed food standards, a major goal of RFK Jr.'s MAHA — th"
+      },
+      {
+        "source": "OilPrice.com",
+        "title": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
+        "description": "The world needs more clean energy, and it needs it fast. As the artificial intelligence boom causes energy demand curves to skyrocket around the world and decarbonization deadlines draw ever closer, a rapid scale-up of low- and zero-emission energy infrastruc…",
+        "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
+        "published_at": "2026-12-02T22:00:00Z",
+        "summary": "The world needs more clean energy, and it needs it fast. As the artificial intelligence boom causes "
+      },
+      {
+        "source": "Al Jazeera English",
+        "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+        "description": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure.",
+        "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action",
+        "published_at": "2026-12-02T21:54:19Z",
+        "summary": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical "
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "AI brings new intelligence to legacy industrial automation systems",
+        "description": "Industrial automation relies on programmable logic controllers (PLCs), industrial computers that control manufacturing equipment and processes. PLCs.ai Inc. is applying artificial intelligence to these systems to make their underlying code more accessible to …",
+        "url": "https://siliconangle.com/2026/12/02/plcs-ai-industrial-automation-neo4jdatatoknowledge/",
+        "published_at": "2026-12-02T21:37:48Z",
+        "summary": "Industrial automation relies on programmable logic controllers (PLCs), industrial computers that con"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 216234,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 966
+    },
+    {
+      "name": "obra/superpowers",
+      "stars": 332246,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 904
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "stars": 78558,
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars_today": 759
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "stars": 21556,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars_today": 694
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "stars": 80210,
+      "language": "Python",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars_today": 689
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Amazon-FMR/Ergo",
+      "downloads": 10300,
+      "likes": 2020,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "description": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks wh"
+    },
+    {
+      "rank": 2,
+      "name": "baidu/Unlimited-SVG",
+      "downloads": 20100,
+      "likes": 1580,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive"
+    },
+    {
+      "rank": 3,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "downloads": 301000,
+      "likes": 4030,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English "
+    },
+    {
+      "rank": 4,
+      "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "downloads": 963000,
+      "likes": 1170,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "description": "A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+    },
+    {
+      "rank": 5,
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "downloads": 7870,
+      "likes": 654,
+      "task": "Image-to-Image",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "description": "A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4"
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "Superintelligence Is Impossible, Scientists Claim",
+      "channel": "Sabine Hossenfelder",
+      "url": "https://www.youtube.com/watch?v=9VyHPrtuLkg",
+      "published_at": "2026-12-02T16:00:26Z"
+    },
+    {
+      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "channel": "Fireship",
+      "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+      "published_at": "2026-12-02T19:53:19Z"
+    },
+    {
+      "title": "Chat GPT Schools Us On DRAG RACING - Artificial Intelligence Shows Us The Way",
+      "channel": "Uncle Tony's Garage",
+      "url": "https://www.youtube.com/watch?v=m8bQJ0ZzqO4",
+      "published_at": "2026-12-02T23:44:04Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Google AI",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published_at": "2026-12-03T18:00:00Z",
+      "summary": "Mid-conversation instruction and tool changes preview"
+    },
+    {
+      "source": "Google AI",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published_at": "2026-12-03T17:00:00Z",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "published_at": "2026-12-03T15:55:32Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published_at": "2026-12-03T14:00:00Z",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+      "source": "Google AI",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published_at": "2026-12-03T14:00:00Z",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00Z",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published_at": "2026-12-03T08:00:00Z",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published_at": "2026-12-03T05:01:31Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published_at": "2026-12-02T20:00:00Z",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "source": "Meta Engineering",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "published_at": "2026-12-02T18:00:15Z",
+      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went furt"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-02T08:00:00Z",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+    }
+  ]
+}
