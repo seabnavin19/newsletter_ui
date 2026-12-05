@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T00:00:52Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Mercola.com",
+        "title": "Study Shows How Light Helps Time Your Immune Defenses",
+        "description": "Your defenses against infection may be weakest when your immune system is out of sync with the light-dark cycle of the day. A 2025 study in larval zebrafish, published in Science Immunology, found that the body's internal clock, or circadian rhythm, helps det…",
+        "url": "https://articles.mercola.com/sites/articles/archive/2026/12/04/study-shows-how-daylight-boosts-immune-system.aspx",
+        "published_at": "2026-12-04T00:00:00Z",
+        "summary": "Your defenses against infection may be weakest when your immune system is out of sync with the light"
+      },
+      {
+        "source": "CNBC",
+        "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+        "description": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers amid growing traction for Chinese rivals.",
+        "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+        "published_at": "2026-12-03T23:53:46Z",
+        "summary": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers am"
+      },
+      {
+        "source": "pymnts.com",
+        "title": "Amazon Enters the Open Model Race With Ergo",
+        "description": "Amazon has mostly been the cloud provider where other companies’ artificial intelligence (AI) models run. This week, it shipped a high-performing open model of its own. Ergo is built for enterprises that want to stop sending their prompts and data to a model …",
+        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo/",
+        "published_at": "2026-12-03T23:53:23Z",
+        "summary": "Amazon has mostly been the cloud provider where other companies’ artificial intelligence (AI) models"
+      },
+      {
+        "source": "Skift",
+        "title": "Etihad, Emirates and the Leaders Defining the Future of Gulf Travel",
+        "description": "From the future of global aviation hubs to the changing economics of hospitality, Skift Global Forum East brings together the executives making some of the most consequential decisions about travel's future in the region.",
+        "url": "https://skift.com/2026/12/03/skift-global-forum-east-2026-speakers/",
+        "published_at": "2026-12-03T23:48:00Z",
+        "summary": "From the future of global aviation hubs to the changing economics of hospitality, Skift Global Forum"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+        "description": "Cognition Inc. today announced that it has raised more than $3 billion in funding at a $78 billion valuation.  Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the investment. The deal comes just three months after Cognition’s previ…",
+        "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+        "published_at": "2026-12-03T23:46:33Z",
+        "summary": "Cognition Inc. today announced that it has raised more than $3 billion in funding at a $78 billion v"
+      },
+      {
+        "source": "Bradenkelley.com",
+        "title": "When Your Customer Sends an AI Agent",
+        "description": "by Braden Kelley and Art Inteligencia My friend Dennis Yu may have found the best use of artificial intelligence yet: skipping hold music. Dennis told his Muse agent to cancel a flight, book a new one, and see whether any of the value in his non-refundable ti…",
+        "url": "https://bradenkelley.com/2026/12/customers-ai-agents-customer-service/",
+        "published_at": "2026-12-03T23:31:35Z",
+        "summary": "by Braden Kelley and Art Inteligencia My friend Dennis Yu may have found the best use of artificial "
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+        "description": "Google LLC today launched Pillowfort, an experimental browser-based canvas from its Google Labs division for building 2D and 3D games with help from artificial intelligence. Pillowfort is aimed at game makers who want AI to take on the grunt work of developme…",
+        "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+        "published_at": "2026-12-03T23:08:39Z",
+        "summary": "Google LLC today launched Pillowfort, an experimental browser-based canvas from its Google Labs divi"
+      },
+      {
+        "source": "New York Post",
+        "title": "The real reasons AI companies are claiming they are going to kill us all",
+        "description": "“Instead of admitting that they’re falling behind and they don’t know what to do, they say, like, ‘Oh, we’re holding back our models in order to do more safety reviews.'”",
+        "url": "https://nypost.com/2026/12/03/tech/the-real-reasons-ai-companies-are-claiming-they-are-going-to-kill-us-all/",
+        "published_at": "2026-12-03T22:57:58Z",
+        "summary": "“Instead of admitting that they’re falling behind and they don’t know what to do, they say, like, ‘O"
+      },
+      {
+        "source": "VOA News",
+        "title": "US curbs on overseas computing could delay flagship Chinese SI models",
+        "description": "Two leading Chinese superintelligence (commonly referred to as artificial intelligence or AI) developers, Zhipu and Moonshot, could face delays in releasing their next flagship models as the United States extends advanced chip controls to overseas data center…",
+        "url": "https://www.voanews.com/a/us-curbs-on-overseas-computing-could-delay-flagship-chinese-si-models-20261203/8230914.html",
+        "published_at": "2026-12-03T22:50:47Z",
+        "summary": "Two leading Chinese superintelligence (commonly referred to as artificial intelligence or AI) develo"
+      },
+      {
+        "source": "Wnd.com",
+        "title": "‘How does that make you feel?’ Jensen Huang grilled over chips linked to Iranian attacks on U.S. troops",
+        "description": "Satellite network reportedly used to target American military installations across the Middle East",
+        "url": "https://www.wnd.com/2026/12/how-does-that-make-you-feel-jensen-huang/",
+        "published_at": "2026-12-03T22:29:32Z",
+        "summary": "Satellite network reportedly used to target American military installations across the Middle East"
+      }
+    ],
+    "community": [
+      {
+        "source": "Hacker News",
+        "title": "I quit big tech to build with AI",
+        "points": 832,
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "comments_count": 441,
+        "author": "James_Stryker_D",
+        "created_at": "2026-12-04T00:55:48Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "points": 705,
+        "url": "https://an.dywa.ng/ecc.html",
+        "comments_count": 503,
+        "author": "cbeuw",
+        "created_at": "2026-12-04T16:00:11Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "points": 552,
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "comments_count": 318,
+        "author": "sheep1165",
+        "created_at": "2026-12-04T13:35:38Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Intellectual Debt After Generative AI",
+        "points": 452,
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "comments_count": 332,
+        "author": "theanonymousone",
+        "created_at": "2026-12-04T07:24:44Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "points": 356,
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "comments_count": 319,
+        "author": "ryan_j_naughton",
+        "created_at": "2026-12-04T04:14:12Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: What non-AI products are you working on?",
+        "points": 64,
+        "url": "https://news.ycombinator.com/item?id=50760079",
+        "comments_count": 90,
+        "author": "simonkk",
+        "created_at": "2026-12-04T12:52:27Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Who is accountable for the acts of AI systems?",
+        "points": 36,
+        "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+        "comments_count": 52,
+        "author": "nadis",
+        "created_at": "2026-12-04T19:20:57Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+        "points": 36,
+        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "comments_count": 25,
+        "author": "zzzeek",
+        "created_at": "2026-12-04T18:44:07Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI Victory Conditions",
+        "points": 34,
+        "url": "https://cottageindustry.ai/p/victory-conditions",
+        "comments_count": 93,
+        "author": "kevinmannix",
+        "created_at": "2026-12-04T16:42:32Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "points": 17,
+        "url": "https://offlaneai.com/",
+        "comments_count": 10,
+        "author": "MykhailoSailor",
+        "created_at": "2026-12-04T20:58:12Z"
+      }
+    ]
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "mattpocock/skills",
+      "stars": 339510,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 694
+    },
+    {
+      "name": "thesysdev/openui",
+      "stars": 17167,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_today": 231
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "stars": 125083,
+      "language": "TypeScript",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars_today": 215
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60596,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars_today": 158
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "stars": 3067,
+      "language": "Kotlin",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "stars_today": 135
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 12,
+      "likes": 4230,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 2,
+      "name": "Amazon-FMR/Ergo",
+      "downloads": 10300,
+      "likes": 2240,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "description": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks wh"
+    },
+    {
+      "rank": 3,
+      "name": "baidu/Unlimited-SVG",
+      "downloads": 20100,
+      "likes": 1810,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive"
+    },
+    {
+      "rank": 4,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 1410,
+      "likes": 0,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 5,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "downloads": 301000,
+      "likes": 3970,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English "
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "7 AI Skills You Actually Need",
+      "channel": "IBM Technology",
+      "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+      "published_at": "2026-12-03T12:00:38Z"
+    },
+    {
+      "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+      "channel": "Paul J Lipsky",
+      "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
+      "published_at": "2026-12-04T14:00:27Z"
+    },
+    {
+      "title": "Machine Learning vs. AI Engineering: How They Actually Work",
+      "channel": "CBT Nuggets",
+      "url": "https://www.youtube.com/watch?v=V5HxIJGR4l4",
+      "published_at": "2026-12-03T15:00:09Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Meta Engineering",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "published_at": "2026-12-04T18:56:54Z",
+      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published_at": "2026-12-04T15:30:06Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": ""
+    }
+  ]
+}
