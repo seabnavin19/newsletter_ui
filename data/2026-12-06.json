@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T00:01:09Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+        "description": "The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance an…",
+        "url": "https://www.nature.com/articles/s41467-026-79748-3.pdf",
+        "published_at": "2026-12-05T00:00:00Z",
+        "summary": "The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate valida"
+      },
+      {
+        "source": "Nature.com",
+        "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "description": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0",
+        "published_at": "2026-12-05T00:00:00Z",
+        "summary": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old "
+      },
+      {
+        "source": "The Verge",
+        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+        "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On…",
+        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "published_at": "2026-12-04T23:33:18Z",
+        "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States "
+      },
+      {
+        "source": "Science Daily",
+        "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+        "description": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel …",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+        "published_at": "2026-12-04T23:09:11Z",
+        "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperfor"
+      },
+      {
+        "source": "pymnts.com",
+        "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets",
+        "description": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoveries have implications for existing cryptographic systems. Tec…",
+        "url": "https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/",
+        "published_at": "2026-12-04T22:52:51Z",
+        "summary": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and oth"
+      },
+      {
+        "source": "Digital Journal",
+        "title": "U of T and Vector researchers create AI agent containment guidelines",
+        "description": "New federal recommendations outline how organizations can restrict AI agents’ access and limit the damage if something goes wrong.\nThe post U of T and Vector researchers create AI agent containment guidelines appeared first on Digital Journal.",
+        "url": "https://www.digitaljournal.com/article/u-of-t-and-vector-researchers-create-ai-agent-containment-guidelines/",
+        "published_at": "2026-12-04T22:26:35Z",
+        "summary": "New federal recommendations outline how organizations can restrict AI agents’ access and limit the d"
+      },
+      {
+        "source": "Digital Journal",
+        "title": "Canadian researchers create guidance on controlling AI agents",
+        "description": "New federal recommendations outline how organizations can restrict AI agents’ access and limit the damage if something goes wrong.\nThe post Canadian researchers create guidance on controlling AI agents appeared first on Digital Journal.",
+        "url": "https://www.digitaljournal.com/article/canadian-researchers-create-guidance-on-controlling-ai-agents/",
+        "published_at": "2026-12-04T22:02:00Z",
+        "summary": "New federal recommendations outline how organizations can restrict AI agents’ access and limit the d"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Cloud cost management turns into a GPU capacity problem",
+        "description": "Cloud cost management used to mean trimming idle instances and negotiating discounts. Now, artificial intelligence has turned it into a high-stakes wager, as companies sign multiyear deals for graphics processing units and tokens tied to technology that chang…",
+        "url": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/",
+        "published_at": "2026-12-04T21:44:40Z",
+        "summary": "Cloud cost management used to mean trimming idle instances and negotiating discounts. Now, artificia"
+      },
+      {
+        "source": "Variety",
+        "title": "YouTube Plans to Demonetize AI Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+        "description": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generat…",
+        "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+        "published_at": "2026-12-04T21:43:11Z",
+        "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dea"
+      },
+      {
+        "source": "Fox News",
+        "title": "Delivery robots are learning sidewalk manners",
+        "description": "Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with CEO Ali Kashani reporting 20% faster moves in crowds.",
+        "url": "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners",
+        "published_at": "2026-12-04T21:30:38Z",
+        "summary": "Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with C"
+      }
+    ],
+    "community": [
+      {
+        "source": "Hacker News",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "points": 265,
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "comments_count": 184,
+        "author": "lukaspetersson",
+        "created_at": "2026-12-05T01:02:50Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "points": 124,
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "comments_count": 37,
+        "author": "gnabgib",
+        "created_at": "2026-12-05T21:20:56Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "points": 102,
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "comments_count": 43,
+        "author": "rbanffy",
+        "created_at": "2026-12-05T14:23:49Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "points": 77,
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+        "comments_count": 11,
+        "author": "ClearwayLaw",
+        "created_at": "2026-12-05T15:34:07Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+        "points": 55,
+        "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+        "comments_count": 5,
+        "author": "sdko",
+        "created_at": "2026-12-05T17:04:27Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI data centers are paying up to 20x more than homebuilders for land",
+        "points": 30,
+        "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+        "comments_count": 2,
+        "author": "gwu78",
+        "created_at": "2026-12-05T15:23:40Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI is to academic research what the tractor was to farming",
+        "points": 16,
+        "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+        "comments_count": 2,
+        "author": "chmaynard",
+        "created_at": "2026-12-05T19:11:37Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+        "points": 12,
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+        "comments_count": 2,
+        "author": "gwu78",
+        "created_at": "2026-12-05T04:02:45Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+        "points": 11,
+        "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+        "comments_count": 0,
+        "author": "gwu78",
+        "created_at": "2026-12-05T04:22:13Z"
+      },
+      {
+        "source": "Hacker News",
+        "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+        "points": 10,
+        "url": "https://arxiv.org/abs/2612.02638",
+        "comments_count": 0,
+        "author": "datascientist",
+        "created_at": "2026-12-05T17:34:14Z"
+      }
+    ]
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "stars": 134768,
+      "language": "N/A",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars_today": 1682
+    },
+    {
+      "name": "mattpocock/skills",
+      "stars": 340460,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1117
+    },
+    {
+      "name": "thesysdev/openui",
+      "stars": 18193,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_today": 969
+    },
+    {
+      "name": "Niko1221/Strata",
+      "stars": 51971,
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars_today": 787
+    },
+    {
+      "name": "Infisical/infisical",
+      "stars": 31954,
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "stars_today": 513
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 63600,
+      "likes": 5180,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 2,
+      "name": "Amazon-FMR/Ergo",
+      "downloads": 20300,
+      "likes": 2360,
+      "task": "Text Generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "description": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks wh"
+    },
+    {
+      "rank": 3,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 7420000,
+      "likes": 1810,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 4,
+      "name": "baidu/Unlimited-SVG",
+      "downloads": 24000,
+      "likes": 1930,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive"
+    },
+    {
+      "rank": 5,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "downloads": 336000,
+      "likes": 4000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English "
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "Mr ChatGPT: Has AI changed education forever? | BBC News",
+      "channel": "BBC News",
+      "url": "https://www.youtube.com/watch?v=IzIC8go5oKQ",
+      "published_at": "2026-12-05T12:00:12Z"
+    },
+    {
+      "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+      "channel": "Paul J Lipsky",
+      "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
+      "published_at": "2026-12-04T14:00:27Z"
+    },
+    {
+      "title": "The AI Bubble is FINALLY Bursting?!",
+      "channel": "Utsav Techie",
+      "url": "https://www.youtube.com/watch?v=gwUbiMFhkok",
+      "published_at": "2026-12-04T08:38:00Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    }
+  ]
+}
