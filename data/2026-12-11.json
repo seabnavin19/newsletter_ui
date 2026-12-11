@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:01:00Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "Workload composition smooths aggregate power demand but leaves short-horizon ramping elevated in AI data centers",
+        "description": "A trace-calibrated model links batch and inference workload arrivals and&nbsp;scheduling in shared graphics processor systems to power variability, showing that queued batch jobs smooth aggregate power fluctuations at mixed workload shares, while short-horizo…",
+        "url": "https://www.nature.com/articles/s41467-026-79665-5.pdf",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "A trace-calibrated model links batch and inference workload arrivals and&nbsp;scheduling in shared g"
+      },
+      {
+        "source": "Manhattan.institute",
+        "title": "The American Dream At 250: Rhetoric Versus Reality",
+        "description": "The United States of America has long been celebrated as the land of opportunity.[1] For anyone who is willing to work hard and play by the rules, the thinking goes, the U.S. offers the best hope to get ahead.[2] Indeed, this is a central premise of the Ameri…",
+        "url": "https://manhattan.institute/article/the-american-dream-at-250-rhetoric-versus-reality",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "The United States of America has long been celebrated as the land of opportunity.[1] For anyone who "
+      },
+      {
+        "source": "Nature.com",
+        "title": "New AlphaFold model maps hidden chemical signals in cells",
+        "description": "The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
+        "url": "https://www.nature.com/articles/d41586-026-04042-7",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
+        "description": "Jamieson et al. uncover a developmental process that turns young mice into caregivers almost overnight. Microglia remodel parenting circuits, enabling pup care to emerge on postnatal day 15 in female and male mice without prior caregiving experience.",
+        "url": "https://www.nature.com/articles/s41593-026-02522-7",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "Jamieson et al. uncover a developmental process that turns young mice into caregivers almost overnig"
+      },
+      {
+        "source": "Nature.com",
+        "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+        "description": "At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
+        "url": "https://www.nature.com/articles/d41586-026-04063-2",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on"
+      },
+      {
+        "source": "Foreign Affairs",
+        "title": "China’s Hidden Cyber Risk: Beijing’s Hackers For Hire Complicate AI Cooperation With America",
+        "description": "As the United States and China discuss high-level artificial intelligence cooperation, a new danger has emerged: systemic cybersecurity failure.",
+        "url": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
+        "published_at": "2026-12-10T00:00:00Z",
+        "summary": "As the United States and China discuss high-level artificial intelligence cooperation, a new danger "
+      },
+      {
+        "source": "New York Post",
+        "title": "It’s not all AI doom and gloom, Gen Z’s future in the job market is bright — even without a computer science degree",
+        "description": "“Right now, we are not necessarily seeing AI taking all the jobs, we're seeing AI changing the jobs,\" said Michael Smith of Eckerd Connects.",
+        "url": "https://nypost.com/2026/12/09/us-news/its-not-all-ai-doom-and-gloom-gen-z-has-a-bright-future-in-the-job-market-even-without-a-computer-science-degree/",
+        "published_at": "2026-12-09T23:33:05Z",
+        "summary": "“Right now, we are not necessarily seeing AI taking all the jobs, we're seeing AI changing the jobs,"
+      },
+      {
+        "source": "Snopes.com",
+        "title": "Did Microsoft president warn about AI language that humans can't understand?",
+        "description": "In December, Microsoft President Brad Smith wrote that artificial intelligence agents \"are beginning to communicate with one another in language that humans don't understand, called neuralese.\"",
+        "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/",
+        "published_at": "2026-12-09T22:13:00Z",
+        "summary": "In December, Microsoft President Brad Smith wrote that artificial intelligence agents \"are beginning"
+      },
+      {
+        "source": "Digital Journal",
+        "title": "AI agents are becoming the new online customers, but are businesses ready?",
+        "description": "Artificial intelligence is changing how consumers interact with businesses, with autonomous agents increasingly researching products, comparing prices and making purchasing decisions. However, this transformation is creating new challenges involving cybersecu…",
+        "url": "https://www.digitaljournal.com/article/ai-agents-are-becoming-the-new-online-customers-but-are-businesses-ready/",
+        "published_at": "2026-12-09T21:51:24Z",
+        "summary": "Artificial intelligence is changing how consumers interact with businesses, with autonomous agents i"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Exa raises $500M more to help AI applications search the web",
+        "description": "Exa Labs Inc., a startup that develops search tools for artificial intelligence applications, has raised $500 million in funding at a $7 billion valuation. Menlo Ventures led the investment. Fortune reported today that TCV, Tiger Global, Evantic Capital and S…",
+        "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+        "published_at": "2026-12-09T21:21:12Z",
+        "summary": "Exa Labs Inc., a startup that develops search tools for artificial intelligence applications, has ra"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "hindsightai/hindsight",
+      "stars": 69638,
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars_today": 2235
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "stars": 16429,
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars_today": 1741
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "stars": 10949,
+      "language": "CSS",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version ",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars_today": 1184
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "stars": 7355,
+      "language": "TypeScript",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars_today": 1102
+    },
+    {
+      "name": "zed-industries/gpui",
+      "stars": 4507,
+      "language": "Rust",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "url": "https://github.com/zed-industries/gpui",
+      "stars_today": 948
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 215000,
+      "likes": 7980,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 2,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 22100000,
+      "likes": 3210,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 3,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 26800000,
+      "likes": 6120000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "Download every shard for your chosen quant into the same folder and open shard 1 in llama.cpp. Shard 2 contains only the n-gram lookup tensor (perlaye"
+    },
+    {
+      "rank": 4,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 2240000,
+      "likes": 1420,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+    },
+    {
+      "rank": 5,
+      "name": "baidu/Unlimited-SVG",
+      "downloads": 35100,
+      "likes": 3080,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive"
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "Anthropic&#39;s mathematician is hiding his work from OpenAI...",
+      "channel": "Fireship",
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "published_at": "2026-12-09T22:22:11Z"
+    },
+    {
+      "title": "What’s REALLY Happening In AI Right Now?",
+      "channel": "AstroKobi",
+      "url": "https://www.youtube.com/watch?v=zByfJmcVSM8",
+      "published_at": "2026-12-09T16:22:46Z"
+    },
+    {
+      "title": "I Found Out How AI Will Actually Wake Up (And It&#39;s Terrifying)",
+      "channel": "Rishabh Bidhuri",
+      "url": "https://www.youtube.com/watch?v=VXMbgiUwlI0",
+      "published_at": "2026-12-09T17:06:21Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Hugging Face",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published_at": "2026-12-10T19:15:09Z",
+      "summary": ""
+    },
+    {
+      "source": "Meta Engineering",
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "published_at": "2026-12-10T18:00:32Z",
+      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "published_at": "2026-12-10T17:06:40Z",
+      "summary": ""
+    },
+    {
+      "source": "Google AI",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published_at": "2026-12-10T17:00:00Z",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    {
+      "source": "Google AI",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published_at": "2026-12-10T17:00:00Z",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "source": "Google AI",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published_at": "2026-12-10T17:00:00Z",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "source": "Google AI",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "published_at": "2026-12-10T16:00:00Z",
+      "summary": "A barn in a grass field"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published_at": "2026-12-10T15:05:52Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published_at": "2026-12-10T15:00:00Z",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published_at": "2026-12-10T14:00:00Z",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published_at": "2026-12-10T13:59:25Z",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published_at": "2026-12-10T12:00:00Z",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published_at": "2026-12-10T09:18:08Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published_at": "2026-12-10T08:00:00Z",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": ""
+    }
+  ]
+}
