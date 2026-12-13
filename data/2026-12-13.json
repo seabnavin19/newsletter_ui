@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:00:56Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Pypi.org",
+        "title": "epanet-ident added to PyPI",
+        "description": "Sensitivity, practical parameter identifiability, optimal calibration sensor placement, and conformal uncertainty quantification for EPANET/WNTR water distribution models.",
+        "url": "https://pypi.org/project/epanet-ident/",
+        "published_at": "2026-12-12T00:00:00Z",
+        "summary": "Sensitivity, practical parameter identifiability, optimal calibration sensor placement, and conforma"
+      },
+      {
+        "source": "PBS",
+        "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+        "description": "Microsoft President Brad Smith issued a warning that artificial intelligence is \"slipping beyond our control.\" Smith called on Congress to take sweeping action to regulate AI before it poses a greater threat to public safety. His warning comes amid cyberattac…",
+        "url": "https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks",
+        "published_at": "2026-12-11T23:50:54Z",
+        "summary": "Microsoft President Brad Smith issued a warning that artificial intelligence is \"slipping beyond our"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
+        "description": "Anthropic PBC has shared an update about the risks posed by its artificial intelligence models and the steps that it’s taking to address them.  The update took the form of two lengthy reports published on Thursday. Anthropic also released a third, 45-page pap…",
+        "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+        "published_at": "2026-12-11T23:39:37Z",
+        "summary": "Anthropic PBC has shared an update about the risks posed by its artificial intelligence models and t"
+      },
+      {
+        "source": "Digital Journal",
+        "title": "AI’s next infrastructure battle is over access to the open web",
+        "description": "As artificial intelligence moves from models trained on historical datasets towards agents seeking information in real time, web data infrastructure is becoming an increasingly important, and contested, part of the AI economy.\nThe post AI’s next infrastructur…",
+        "url": "https://www.digitaljournal.com/article/ais-next-infrastructure-battle-is-over-access-to-the-open-web-2/",
+        "published_at": "2026-12-11T23:15:38Z",
+        "summary": "As artificial intelligence moves from models trained on historical datasets towards agents seeking i"
+      },
+      {
+        "source": "Digital Journal",
+        "title": "AI networking enters a new era as Ethernet switch sales more than double",
+        "description": "Artificial intelligence is driving a major transformation in data centre networking, with Ethernet switch sales surging and 1.6 terabit technology achieving unprecedented adoption. New research suggests the infrastructure supporting AI is entering a decisive …",
+        "url": "https://www.digitaljournal.com/article/ai-networking-enters-a-new-era-as-ethernet-switch-sales-more-than-double/",
+        "published_at": "2026-12-11T22:56:33Z",
+        "summary": "Artificial intelligence is driving a major transformation in data centre networking, with Ethernet s"
+      },
+      {
+        "source": "Nextgov",
+        "title": "Federal agencies face new challenges as AI pricing shifts to tokens",
+        "description": "Federal officials said agencies need to better plan for token consumption and ensure AI tools translate into mission value.",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
+        "published_at": "2026-12-11T22:04:00Z",
+        "summary": "Federal officials said agencies need to better plan for token consumption and ensure AI tools transl"
+      },
+      {
+        "source": "Entrepreneur",
+        "title": "You Probably Would Never Realize These Hotels Have the Same Owner. The Strategy Is a ‘Little Bit of a Risk’ — And a Big Success.",
+        "description": "Tim Harmon, founder and CEO of Palisades Hospitality Group, which owns Mosaic Hotel Collection, breaks down the business strategy. See more.",
+        "url": "https://www.entrepreneur.com/building-a-business/you-probably-would-never-realize-these-hotels-have-the-same-owner-the-strategy-is-a-little-bit-of-a-risk-and-a-big-success",
+        "published_at": "2026-12-11T22:03:19Z",
+        "summary": "Tim Harmon, founder and CEO of Palisades Hospitality Group, which owns Mosaic Hotel Collection, brea"
+      },
+      {
+        "source": "Ubergizmo",
+        "title": "Samsung’s AI Glasses That Translate, Take Photos and Give Directions Go on Sale",
+        "description": "Samsung's Gemini glasses are on sale in the US from Warby Parker ($395) and Gentle Monster ($449 to $489). Phones supported, features and stock.",
+        "url": "https://www.ubergizmo.com/2026/12/samsung-intelligent-eyewear-gemini-ai-smart-glasses/",
+        "published_at": "2026-12-11T21:53:12Z",
+        "summary": "Samsung's Gemini glasses are on sale in the US from Warby Parker ($395) and Gentle Monster ($449 to "
+      },
+      {
+        "source": "Artificialanalysis.ai",
+        "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+        "description": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "published_at": "2026-12-11T21:12:51Z",
+        "summary": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index"
+      },
+      {
+        "source": "Reason",
+        "title": "[Eugene Volokh] \"The Constitution of Artificial Intelligence,\" by Yale Lawprofs Ketan Ramakrishnan & E. Garrett West",
+        "description": "An extremely interesting draft, on a very important topic; the Abstract (formatting tweaked): The executive branch is rapidly integrating powerful...",
+        "url": "https://reason.com/volokh/2026/12/11/the-constitution-of-artificial-intelligence-by-yale-lawprofs-ketan-ramakrishnan-e-garrett-west/",
+        "published_at": "2026-12-11T20:52:05Z",
+        "summary": "An extremely interesting draft, on a very important topic; the Abstract (formatting tweaked): The ex"
+      }
+    ],
+    "community": []
+  },
+  "papers": [
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "published": "2026-12-10",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimod"
+    },
+    {
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan"
+      ],
+      "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+      "url": "http://arxiv.org/abs/2612.17344v1",
+      "published": "2026-12-10",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent ap"
+    },
+    {
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "authors": [
+        "Alejandro J. Garza",
+        "Duccio Malinverni",
+        "Nidhin Thomas"
+      ],
+      "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interactions that ab initio methods find where the antiviral drug lenacapavir binds the capsid of human immunodeficiency virus, which superposed atomic densities do not. In X-ray crystallography, RhoVER densities reproduce the improvements of explicit quantum calculations over conventional spherical-atom models, while in electron diffraction they reveal a hydrogen bond absent from a previously deposited structure. These results establish electron-density learning as a physics-based framework for predicting diverse observables without property-specific training, making electronic structure accessible at biological scales.",
+      "url": "http://arxiv.org/abs/2612.17340v1",
+      "published": "2026-12-10",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires comput"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee"
+      ],
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "published": "2026-12-10",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such m"
+    },
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang"
+      ],
+      "abstract": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "published": "2026-12-10",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable cap"
+    }
+  ],
+  "github_repos": [
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "stars": 9791,
+      "language": "TypeScript",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars_today": 1618
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "stars": 86289,
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars_today": 1416
+    },
+    {
+      "name": "mksglu/context-mode",
+      "stars": 37890,
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars_today": 1274
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "stars": 210586,
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars_today": 1109
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "stars": 39185,
+      "language": "Go",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "stars_today": 1090
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 269000,
+      "likes": 8890,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 2,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 3620000,
+      "likes": 1930,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+    },
+    {
+      "rank": 3,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 26300000,
+      "likes": 3580,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 4,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 26800000,
+      "likes": 8800000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shar"
+    },
+    {
+      "rank": 5,
+      "name": "ideogram-ai/Ideogram-4.6-dev",
+      "downloads": 5290,
+      "likes": 906,
+      "task": "Image-to-Image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "description": ""
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "OpenAI Is So Back",
+      "channel": "Matthew Berman",
+      "url": "https://www.youtube.com/watch?v=TcFllBLc8F0",
+      "published_at": "2026-12-11T20:58:35Z"
+    },
+    {
+      "title": "We are not ready for this...",
+      "channel": "Riley Brown",
+      "url": "https://www.youtube.com/watch?v=-V4VI0UIfO0",
+      "published_at": "2026-12-12T04:46:02Z"
+    },
+    {
+      "title": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
+      "channel": "Paul J Lipsky",
+      "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk",
+      "published_at": "2026-12-11T19:42:40Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": []
+}
