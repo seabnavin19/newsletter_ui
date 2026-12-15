@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:01:13Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "CBS News",
+        "title": "60 Minutes Transcript: Dario Amodei on AI's risks and benefits",
+        "description": "Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, talks about the promises and perils of the technology.",
+        "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "published_at": "2026-12-14T00:00:13Z",
+        "summary": "Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, t"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Low-energy in-memory computing with high-resistance and low-current memristor arrays",
+        "description": "The absence of high-resistance memristors and arrays restricts the scalability of in-memory computing. Stably operated Ru:Pt/HfO2/Pt memristors are shown in high-resistance states and wafer-scale arrays are fabricated with uniformity and low energy consumptio…",
+        "url": "https://www.nature.com/articles/s41563-026-02821-1",
+        "published_at": "2026-12-14T00:00:00Z",
+        "summary": "The absence of high-resistance memristors and arrays restricts the scalability of in-memory computin"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Is mathematics solved? How AI took over a field in four years",
+        "description": "And why it might be coming for your discipline next.",
+        "url": "https://www.nature.com/articles/d41586-026-04090-z",
+        "published_at": "2026-12-14T00:00:00Z",
+        "summary": "And why it might be coming for your discipline next."
+      },
+      {
+        "source": "Nature.com",
+        "title": "A conceptual framework for empathy",
+        "description": "Progress in&nbsp;elucidating empathy’s implementation has outpaced the conceptual vocabulary used to describe it. In this Review, Hong and Smith distinguish affective state sharing from prosocial behaviour, elaborating a conceptual framework that describes wh…",
+        "url": "https://www.nature.com/articles/s41583-026-01108-3",
+        "published_at": "2026-12-14T00:00:00Z",
+        "summary": "Progress in&nbsp;elucidating empathy’s implementation has outpaced the conceptual vocabulary used to"
+      },
+      {
+        "source": "Digitimes",
+        "title": "Agentic AI drives computing and power demand, testing TSMC and ODMs on carbon and grid constraints",
+        "description": "As artificial intelligence evolves beyond generative models toward agentic AI, computing requirements are shifting in fundamental ways. Unlike model training, which relies on sustained, high-load computation, agentic AI repeatedly calls multiple frontier mode…",
+        "url": "https://www.digitimes.com/news/a20261211PD212/demand-tsmc-data-center-aws-capacity.html",
+        "published_at": "2026-12-13T23:29:54Z",
+        "summary": "As artificial intelligence evolves beyond generative models toward agentic AI, computing requirement"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+        "description": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+        "published_at": "2026-12-13T23:16:27Z",
+        "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "AI hacking agents stop to play video games planted in their path",
+        "description": "Cyberthreat deception startup Tracebit Ltd. has released the findings of a new study revealing how many artificial intelligence hacking agents stop to play video games planted in their path. The games were found to slow the agents down considerably, cutting i…",
+        "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+        "published_at": "2026-12-13T22:23:45Z",
+        "summary": "Cyberthreat deception startup Tracebit Ltd. has released the findings of a new study revealing how m"
+      },
+      {
+        "source": "The Times of India",
+        "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' passes away at 87",
+        "description": "Lee Majors, actor known for television roles in The Six Million Dollar Man and The Fall Guy, died aged 87. His wife Faith Majors said he died peacefully on Saturday, while the cause of death was not disclosed. He portrayed astronaut Steve Austin, whose body w…",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-passes-away-at-87/articleshow/136709941.cms",
+        "published_at": "2026-12-13T21:13:54Z",
+        "summary": "Lee Majors, actor known for television roles in The Six Million Dollar Man and The Fall Guy, died ag"
+      },
+      {
+        "source": "R-bloggers.com",
+        "title": "How to Calculate Expected Threat (xT) in R",
+        "description": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R: A Complete Football Analytics Guide Learn how to quantify the attacking value of football actions using spatial event data, Markov models, transition matrice…",
+        "url": "https://www.r-bloggers.com/2026/12/how-to-calculate-expected-threat-xt-in-r/",
+        "published_at": "2026-12-13T20:04:23Z",
+        "summary": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R"
+      },
+      {
+        "source": "Billboard",
+        "title": "Lee Majors Death: ‘The Six Million Dollar Man’ Star Dies at 87",
+        "description": "Lee Majors, who starred in \"The Six Million Dollar Man\" and \"The Fall Guy,\" has died. He was 87.",
+        "url": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
+        "published_at": "2026-12-13T19:20:56Z",
+        "summary": "Lee Majors, who starred in \"The Six Million Dollar Man\" and \"The Fall Guy,\" has died. He was 87."
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "stars": 14898,
+      "language": "TypeScript",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars_today": 3388
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "stars": 104099,
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 1923
+    },
+    {
+      "name": "mksglu/context-mode",
+      "stars": 40298,
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars_today": 1524
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "stars": 272279,
+      "language": "Python",
+      "description": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars_today": 676
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "stars": 54048,
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars_today": 672
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 313000,
+      "likes": 9590,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 2,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 1940,
+      "likes": 0,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitation"
+    },
+    {
+      "rank": 3,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 26800000,
+      "likes": 11200000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "v6 — current GGUFs · v1.8 — original GGUFs · Compare benchmark results"
+    },
+    {
+      "rank": 4,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 30400000,
+      "likes": 3870,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 5,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 4500000,
+      "likes": 2170,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "I’ve Been Timing AI All Wrong",
+      "channel": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
+      "published_at": "2026-12-13T14:54:02Z"
+    },
+    {
+      "title": "GPT 6.3 Astra should not be trusted ⟡ 2026 State of AI ⟡ Nano Banana Audio? ⌁ Syntax Weekly ⌁",
+      "channel": "Syntax",
+      "url": "https://www.youtube.com/watch?v=OB3tJUiIeOE",
+      "published_at": "2026-12-14T19:33:10Z"
+    },
+    {
+      "title": "Artificial Intelligence ( AI ) | شنو هو الذكاء الاصطناعي",
+      "channel": "Nid Academy",
+      "url": "https://www.youtube.com/watch?v=qXs7npxtrP4",
+      "published_at": "2026-12-14T17:30:44Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Hugging Face",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published_at": "2026-12-14T21:49:44Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "2026-12-14T20:00:00Z",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published_at": "2026-12-14T18:00:00Z",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_at": "2026-12-14T18:00:00Z",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "source": "Meta Engineering",
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "published_at": "2026-12-14T17:00:41Z",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-a"
+    },
+    {
+      "source": "Meta Engineering",
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "published_at": "2026-12-14T16:59:59Z",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had t"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_at": "2026-12-14T12:00:00Z",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    },
+    {
+      "source": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+    }
+  ]
+}
