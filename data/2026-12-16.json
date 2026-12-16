@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:01:06Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+        "description": "LeafCutter2 identifies and quantifies alternative splicing that triggers nonsense-mediated mRNA decay. The authors map unproductive splicing across human tissues and non-human species, and link it to gene expression and Alzheimer’s disease risk.",
+        "url": "https://www.nature.com/articles/s41588-026-02874-7",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "LeafCutter2 identifies and quantifies alternative splicing that triggers nonsense-mediated mRNA deca"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Fast hierarchical detection and classification of electrical faults and shading events in grid-connected PV systems using residual signals, wavelet decomposition, and machine learning",
+        "description": "Scientific Reports - Fast hierarchical detection and classification of electrical faults and shading events in grid-connected PV systems using residual signals, wavelet decomposition, and machine...",
+        "url": "https://www.nature.com/articles/s41598-026-84092-z.pdf",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "Scientific Reports - Fast hierarchical detection and classification of electrical faults and shading"
+      },
+      {
+        "source": "Nature.com",
+        "title": "How I’m using AI to help biologists reinvent discovery",
+        "description": "A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.",
+        "url": "https://www.nature.com/articles/d41586-026-04040-9",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+        "description": "Letter to the Editor",
+        "url": "https://www.nature.com/articles/d41586-026-04086-9",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "Letter to the Editor"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Is biology AI’s biggest challenge?",
+        "description": "Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.",
+        "url": "https://www.nature.com/articles/d41586-026-03979-z",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "Biomedical scientists are embracing AI. They need to determine where the tools add most value — and "
+      },
+      {
+        "source": "Nature.com",
+        "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+        "description": "We asked scientists at the world’s biggest AI research conference for their predictions.",
+        "url": "https://www.nature.com/articles/d41586-026-04069-w",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "We asked scientists at the world’s biggest AI research conference for their predictions."
+      },
+      {
+        "source": "Nature.com",
+        "title": "A cortical functional network mediating naturalistic navigation in humans",
+        "description": "Zhang et al. used fMRI and encoding models to map 11 functional regions in the human cerebral cortex that mediate naturalistic spatial navigation. Tuning in these regions is high dimensional and varies along broad gradients that span the cortex.",
+        "url": "https://www.nature.com/articles/s41593-026-02528-1",
+        "published_at": "2026-12-15T00:00:00Z",
+        "summary": "Zhang et al. used fMRI and encoding models to map 11 functional regions in the human cerebral cortex"
+      },
+      {
+        "source": "DigitalCommerce360",
+        "title": "What defending against AI fraud looks like in 2026",
+        "description": "[Editor’s note: A version of this story first appeared in the report AI Spotlight: Enabling Purchases While Stopping Fraud in Agentic Commerce, which can be downloaded in full in Digital Commerce 360’s Industry Resources library.]  Different retailers and tec…",
+        "url": "https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/",
+        "published_at": "2026-12-14T23:57:38Z",
+        "summary": "[Editor’s note: A version of this story first appeared in the report AI Spotlight: Enabling Purchase"
+      },
+      {
+        "source": "CNBC",
+        "title": "Stock market today: Live updates",
+        "description": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+        "published_at": "2026-12-14T23:45:51Z",
+        "summary": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Google releases new Gemini agent, major Gemini Live upgrade",
+        "description": "Google LLC today started rolling out a major update to its Gemini artificial intelligence app for consumers. The release introduces an AI agent that users can access through a new “Agent” tab. Additionally, Google has upgraded the app’s Gemini Live mode. The …",
+        "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+        "published_at": "2026-12-14T23:43:02Z",
+        "summary": "Google LLC today started rolling out a major update to its Gemini artificial intelligence app for co"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "heygen-com/hyperframes",
+      "stars": 106673,
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 3193
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "stars": 17269,
+      "language": "TypeScript",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars_today": 2654
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "stars": 15977,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 1685
+    },
+    {
+      "name": "mksglu/context-mode",
+      "stars": 41155,
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars_today": 968
+    },
+    {
+      "name": "mattpocock/skills",
+      "stars": 348252,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 953
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 22000,
+      "likes": 2830,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitation"
+    },
+    {
+      "rank": 2,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 332000,
+      "likes": 9920,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 3,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 26800000,
+      "likes": 12100000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "v6 — current GGUFs · v1.8 — original GGUFs · Compare benchmark results"
+    },
+    {
+      "rank": 4,
+      "name": "ideogram-ai/Ideogram-4.6-dev",
+      "downloads": 7990,
+      "likes": 1210,
+      "task": "Image-to-Image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "description": ""
+    },
+    {
+      "rank": 5,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 31900000,
+      "likes": 4010,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "ChatGPT just dropped a nuke..",
+      "channel": "Asmongold TV  ",
+      "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+      "published_at": "2026-12-14T21:30:25Z"
+    },
+    {
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "published_at": "2026-12-14T19:31:56Z"
+    },
+    {
+      "title": "Generative AI Full Course 2027 | Complete Gen AI Tutorial for Beginners",
+      "channel": "Sheryians Coding School",
+      "url": "https://www.youtube.com/watch?v=DN6pcIoW1qA",
+      "published_at": "2026-12-14T14:00:00Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Google DeepMind",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published_at": "2026-12-15T18:01:30Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published_at": "2026-12-15T18:00:53Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "source": "Google AI",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "a video showing the flow launch film"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published_at": "2026-12-15T17:53:30Z",
+      "summary": ""
+    },
+    {
+      "source": "Google AI",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published_at": "2026-12-15T17:30:00Z",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedest"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "2026-12-15T15:47:52Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_at": "2026-12-15T15:13:08Z",
+      "summary": ""
+    },
+    {
+      "source": "Google AI",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published_at": "2026-12-15T15:00:00Z",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
+    },
+    {
+      "source": "Google AI",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "published_at": "2026-12-15T14:00:00Z",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published_at": "2026-12-15T09:55:26Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published_at": "2026-12-15T08:00:00Z",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "source": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "2026-12-15T06:00:00Z",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": ""
+    }
+  ]
+}
