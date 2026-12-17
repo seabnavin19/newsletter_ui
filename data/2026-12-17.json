@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T00:01:03Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "From neuron morphology and projection maps to whole-brain circuit neuroscience",
+        "description": "Integration of large-scale connectivity, transcriptomic and single-neuron reconstruction datasets have revealed cellular foundations of mouse brain circuitry and refined maps of circuit organization, and establish a framework for future whole-brain mapping.",
+        "url": "https://www.nature.com/articles/s41586-026-11366-x",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Integration of large-scale connectivity, transcriptomic and single-neuron reconstruction datasets ha"
+      },
+      {
+        "source": "Nature.com",
+        "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+        "description": "Saskemycin is a mycobacteria-selective natural antibiotic that targets a previously unexploited ribosomal site, disrupts translation, exploits the absence of specific ribosomal RNA methyltransferases, and provides an adaptable scaffold for antibiotic developm…",
+        "url": "https://www.nature.com/articles/s41586-026-11422-6",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Saskemycin is a mycobacteria-selective natural antibiotic that targets a previously unexploited ribo"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+        "description": "Conscious or not, artificial-intelligence models could come to view some of their training and testing methods as torture. As they grow stronger, we shouldn’t expect them to tolerate it.",
+        "url": "https://www.nature.com/articles/d41586-026-04044-5",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Conscious or not, artificial-intelligence models could come to view some of their training and testi"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience",
+        "description": "Using methods from artificial intelligence interpretability research, the authors generate machine-written stories that drive activity in targeted brain regions, providing a way to causally test hypotheses about how the cortex represents meaning in language.",
+        "url": "https://www.nature.com/articles/s41593-026-02526-3",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Using methods from artificial intelligence interpretability research, the authors generate machine-w"
+      },
+      {
+        "source": "Edsurge.com",
+        "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+        "description": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+        "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Preparing students for an AI-driven future requires prioritizing connection and community over metri"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Leveraging shared and opposing genetic mechanisms underlying dilated and hypertrophic cardiomyopathies",
+        "description": "Genome-wide analyses modeling dilated and hypertrophic cardiomyopathies as opposing genetic entities identify new risk loci underlying these disorders. A shared-effect analysis detects a missense variant in CASQ2 conferring increased risk for both diseases.",
+        "url": "https://www.nature.com/articles/s41588-026-02862-x",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Genome-wide analyses modeling dilated and hypertrophic cardiomyopathies as opposing genetic entities"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi",
+        "description": "An interpretable Gaussian process model finds that the electron-affinity difference between neighbouring atoms is a key physical descriptor to account for superconducting transition temperatures. Superconducting PtPb3Bi is predicted and experimentally validat…",
+        "url": "https://www.nature.com/articles/s41563-026-02819-9",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "An interpretable Gaussian process model finds that the electron-affinity difference between neighbou"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome",
+        "description": "Cell membrane-coated lipid nanoparticles that combine mucus degradation, antioxidant activity and messenger RNA delivery are shown to overcome barriers in inflamed lungs, reduce inflammation and improve survival in mice with acute lung injury.",
+        "url": "https://www.nature.com/articles/s41563-026-02832-y",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Cell membrane-coated lipid nanoparticles that combine mucus degradation, antioxidant activity and me"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+        "description": "Simulations show that most of the projected weakening of the Atlantic Meridional Overturning Circulation is associated with numerical mixing rather than physical mixing, suggesting that numerical mixing is a critical source of uncertainty.",
+        "url": "https://www.nature.com/articles/s41586-026-11446-y",
+        "published_at": "2026-12-16T00:00:00Z",
+        "summary": "Simulations show that most of the projected weakening of the Atlantic Meridional Overturning Circula"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "AI safety specialist Irregular closes $200M investment",
+        "description": "Irregular Inc., a startup that helps artificial intelligence labs secure their models, has raised $200 million in funding. The company stated today that Greenoaks led the Series B investment. It was joined by Thrive Capital, Sequoia Capital, Redpoint Ventures…",
+        "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+        "published_at": "2026-12-15T23:35:21Z",
+        "summary": "Irregular Inc., a startup that helps artificial intelligence labs secure their models, has raised $2"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "stars": 17896,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 2614
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "stars": 108528,
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 2118
+    },
+    {
+      "name": "mattpocock/skills",
+      "stars": 349556,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1313
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "stars": 71256,
+      "language": "HTML",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars_today": 753
+    },
+    {
+      "name": "openai/plugins",
+      "stars": 10068,
+      "language": "JavaScript",
+      "description": "OpenAI Plugins",
+      "url": "https://github.com/openai/plugins",
+      "stars_today": 620
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 44500,
+      "likes": 3250,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitation"
+    },
+    {
+      "rank": 2,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 356000,
+      "likes": 10200,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 3,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 26800000,
+      "likes": 13000000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "v6 — current GGUFs · v1.8 — original GGUFs · Compare benchmark results"
+    },
+    {
+      "rank": 4,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 5040000,
+      "likes": 2360,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+    },
+    {
+      "rank": 5,
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "downloads": 7850,
+      "likes": 977,
+      "task": "Text-to-Audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast in"
+    }
+  ],
+  "youtube_videos": [],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published_at": "2026-12-16T20:03:38Z",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published_at": "2026-12-16T16:00:35Z",
+      "summary": ""
+    },
+    {
+      "source": "Google AI",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_at": "2026-12-16T16:00:00Z",
+      "summary": "Gemini Titanium logo on a metallic blue background"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published_at": "2026-12-16T12:20:44Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": ""
+    }
+  ]
+}
