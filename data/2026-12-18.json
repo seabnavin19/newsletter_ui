@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:01:14Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Edsurge.com",
+        "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+        "description": "Assignments that stretch student thinking must change at the pace of technology.",
+        "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+        "published_at": "2026-12-17T00:00:00Z",
+        "summary": "Assignments that stretch student thinking must change at the pace of technology."
+      },
+      {
+        "source": "Nature.com",
+        "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling",
+        "description": "muSim is a framework for modeling how the brain controls movement by simulating the motor cortex with a recurrent neural network driving a musculoskeletal model, trained using sensory feedback.",
+        "url": "https://www.nature.com/articles/s41592-026-03395-1",
+        "published_at": "2026-12-17T00:00:00Z",
+        "summary": "muSim is a framework for modeling how the brain controls movement by simulating the motor cortex wit"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors",
+        "description": "Direct metal deposition on soft materials for bioelectronic applications remains challenging. An anti-swelling and vacuum-processable organohydrogel enables the direct vacuum deposition of metal onto soft, water-containing substrates, forming electrodes that …",
+        "url": "https://www.nature.com/articles/s41563-026-02828-8",
+        "published_at": "2026-12-17T00:00:00Z",
+        "summary": "Direct metal deposition on soft materials for bioelectronic applications remains challenging. An ant"
+      },
+      {
+        "source": "Nature.com",
+        "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+        "description": "Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally.",
+        "url": "https://www.nature.com/articles/d41586-026-04156-y",
+        "published_at": "2026-12-17T00:00:00Z",
+        "summary": "Conjectures are AI-generated insights supported by computational evidence but not yet confirmed expe"
+      },
+      {
+        "source": "Elastic.co",
+        "title": "Elastic and AWS accelerate the agentic AI era",
+        "description": "From enterprise search and data federation to agentic AI, security, and intelligent operations, Elastic and AWS are advancing a shared vision for the next generation of enterprise technology as evidenced at AWS re:Invent.",
+        "url": "https://www.elastic.co/blog/elastic-aws-reinvent-2026",
+        "published_at": "2026-12-17T00:00:00Z",
+        "summary": "From enterprise search and data federation to agentic AI, security, and intelligent operations, Elas"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+        "description": "If robots are ever going to replace human labor out here in the real world, they’re going to have to be much smarter than they currently are now. And investors are spending a lot of money trying to make that happen, with the latest beneficiary being the San F…",
+        "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+        "published_at": "2026-12-16T23:42:35Z",
+        "summary": "If robots are ever going to replace human labor out here in the real world, they’re going to have to"
+      },
+      {
+        "source": "Biztoc.com",
+        "title": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks",
+        "description": "Google has introduced Gemini Titanium, an artificial intelligence designed to defend against AI-powered cyberattacks. “As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” the tech giant wrote in its announcement We…",
+        "url": "https://biztoc.com/x/2f776014034eff0d",
+        "published_at": "2026-12-16T23:20:18Z",
+        "summary": "Google has introduced Gemini Titanium, an artificial intelligence designed to defend against AI-powe"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+        "description": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range. Titanium is aimed at security teams up against hac…",
+        "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+        "published_at": "2026-12-16T22:29:55Z",
+        "summary": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity "
+      },
+      {
+        "source": "Theregister.com",
+        "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+        "description": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+        "url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+        "published_at": "2026-12-16T22:06:52Z",
+        "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make th"
+      },
+      {
+        "source": "Theregister.com",
+        "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+        "description": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+        "published_at": "2026-12-16T22:06:52Z",
+        "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make th"
+      }
+    ],
+    "community": []
+  },
+  "papers": [
+    {
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "authors": [
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji"
+      ],
+      "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "published": "2026-12-16",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilem"
+    },
+    {
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "authors": [
+        "Akshat Gupta",
+        "Alexander Lu",
+        "Janice May Lin"
+      ],
+      "abstract": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 distribution is found by adding isotropic Gaussian perturbations to the original model weights. Second, we show that larger perturbation magnitudes are best matched by higher temperatures, making weight-perturbation magnitude a direct knob for controlling the amount of stochastic variation produced by weight-space sampling. Third, we show that this correspondence extends beyond single-token sampling. In test-time scaling experiments on code and math benchmarks, weight-space sampling reaches similar accuracy to token-space sampling, solving largely the same problems. Finally, we show that perturbing only the normalization layers, which hold less than 0.01% of the parameters in the models we study, recovers most of the variation achieved by perturbing the entire model, giving a parameter-efficient path towards weight-space sampling at test time. With this work, we recast language model sampling from being a choice among tokens to a choice among nearby models.",
+      "url": "http://arxiv.org/abs/2612.27227v1",
+      "published": "2026-12-16",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means"
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu"
+      ],
+      "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "published": "2026-12-16",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation,"
+    },
+    {
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": [
+        "Or Tal",
+        "Yossi Adi"
+      ],
+      "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "url": "http://arxiv.org/abs/2612.27220v1",
+      "published": "2026-12-16",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument o"
+    },
+    {
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "authors": [
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu"
+      ],
+      "abstract": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+      "url": "http://arxiv.org/abs/2612.27215v1",
+      "published": "2026-12-16",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cach"
+    }
+  ],
+  "github_repos": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "stars": 19155,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 1432
+    },
+    {
+      "name": "mattpocock/skills",
+      "stars": 350822,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1341
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "stars": 72484,
+      "language": "HTML",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars_today": 1270
+    },
+    {
+      "name": "openai/plugins",
+      "stars": 11216,
+      "language": "JavaScript",
+      "description": "OpenAI Plugins",
+      "url": "https://github.com/openai/plugins",
+      "stars_today": 1238
+    },
+    {
+      "name": "obra/superpowers",
+      "stars": 339774,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 576
+    }
+  ],
+  "hf_models": [
+    {
+      "rank": 1,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 66800,
+      "likes": 3590,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitation"
+    },
+    {
+      "rank": 2,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "downloads": 379000,
+      "likes": 10400,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, "
+    },
+    {
+      "rank": 3,
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "downloads": 9010,
+      "likes": 1080,
+      "task": "Text-to-Audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast in"
+    },
+    {
+      "rank": 4,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 26800000,
+      "likes": 13800000,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "v6 — current GGUFs · v1.8 — original GGUFs · Compare benchmark results"
+    },
+    {
+      "rank": 5,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 5480000,
+      "likes": 2460,
+      "task": "Image-Text-to-Text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+    }
+  ],
+  "youtube_videos": [
+    {
+      "title": "AI Is Making You DUMB!🔥🔥🔥",
+      "channel": "Technical Guruji",
+      "url": "https://www.youtube.com/watch?v=oTWuSvzioWM",
+      "published_at": "2026-12-17T15:57:05Z"
+    },
+    {
+      "title": "OpenAI’s GPT Astra Takes to the Next Level With Lip-Reading Capabilities",
+      "channel": "Haqeeqat TV",
+      "url": "https://www.youtube.com/watch?v=jtfcsW0vBf4",
+      "published_at": "2026-12-17T20:25:15Z"
+    },
+    {
+      "title": "AI Current Affairs 2026 | Science Current Affairs 2026 | Artificial Intelligence 2026 | AI GK",
+      "channel": "Ravi Aditi Classes",
+      "url": "https://www.youtube.com/watch?v=fkZ_uEkX8cI",
+      "published_at": "2026-12-17T02:30:03Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Hugging Face",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "published_at": "2026-12-17T22:51:03Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published_at": "2026-12-17T19:24:18Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published_at": "2026-12-17T17:52:43Z",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+      "source": "Google AI",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "EmbeddingGemma for Biomedicine"
+    },
+    {
+      "source": "Google AI",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+    },
+    {
+      "source": "Google AI",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published_at": "2026-12-17T14:00:00Z",
+      "summary": "Scrolling collage of various artistic works"
+    },
+    {
+      "source": "Meta Engineering",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "published_at": "2026-12-17T00:30:37Z",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text "
+    },
+    {
+      "source": "OpenAI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": ""
+    }
+  ]
+}
