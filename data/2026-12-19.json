@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:01:14Z",
+  "news": {
+    "headlines": [
+      {
+        "source": "Nature.com",
+        "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+        "description": "The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+        "url": "https://www.nature.com/articles/d41586-026-04106-8",
+        "published_at": "2026-12-18T00:00:00Z",
+        "summary": "The inclusion of watermarking or random characters can change the accuracy of model outputs."
+      },
+      {
+        "source": "Entrepreneur",
+        "title": "AI Is Making Brands Sound the Same. Here’s How to Protect Yours.",
+        "description": "AI is built to predict the average. Here's how to use it for speed without letting it erase what makes your brand stand out.",
+        "url": "https://www.entrepreneur.com/building-a-business/ai-is-making-brands-sound-the-same-heres-how-to-protect-yours",
+        "published_at": "2026-12-18T00:00:00Z",
+        "summary": "AI is built to predict the average. Here's how to use it for speed without letting it erase what mak"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Infrastructure financing startup Crux raises $100M in funding",
+        "description": "Crux Climate Inc., a startup that helps clean energy companies and manufacturers secure financing for new projects, has raised $100 million in funding. G2 Venture Partners and the California State Teachers Retirement System led the Series C round. Crux stated…",
+        "url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+        "published_at": "2026-12-17T23:48:16Z",
+        "summary": "Crux Climate Inc., a startup that helps clean energy companies and manufacturers secure financing fo"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+        "description": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in grants for scientists to test them. The catalog comes out of t…",
+        "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+        "published_at": "2026-12-17T22:29:39Z",
+        "summary": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open cat"
+      },
+      {
+        "source": "CBS News",
+        "title": "AI solved an Epstein files mystery — and maybe killed a privacy tool",
+        "description": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
+        "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/",
+        "published_at": "2026-12-17T22:11:13Z",
+        "summary": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 rec"
+      },
+      {
+        "source": "Nextgov",
+        "title": "Lawmakers signal aim for greater frontier AI model evaluation funding next year",
+        "description": "The White House also supports increased appropriations.",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/",
+        "published_at": "2026-12-17T22:08:00Z",
+        "summary": "The White House also supports increased appropriations."
+      },
+      {
+        "source": "OilPrice.com",
+        "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
+        "description": "Artificial intelligence is powering a clean energy revolution in two key and diametrically opposed ways. The runaway energy demand of AI data center hyperscalers is causing the public and private sectors alike to adopt an all-of-the-above approach to energy d…",
+        "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/AI-Cuts-Fusion-Plasma-Analysis-From-Hours-to-Seconds.html",
+        "published_at": "2026-12-17T22:00:00Z",
+        "summary": "Artificial intelligence is powering a clean energy revolution in two key and diametrically opposed w"
+      },
+      {
+        "source": "SiliconANGLE News",
+        "title": "Meta launches Muse Realtime Voice speech model",
+        "description": "Meta Platforms Inc. today introduced a new artificial intelligence model that takes verbal instructions as input and generates synthetic speech in response.  Muse Realtime Voice, as it’s called, starts replying to user requests in a few hundred milliseconds. …",
+        "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+        "published_at": "2026-12-17T21:23:50Z",
+        "summary": "Meta Platforms Inc. today introduced a new artificial intelligence model that takes verbal instructi"
+      },
+      {
+        "source": "HuffPost",
+        "title": "Mamdani Just Got A Huge Win Over Amazon",
+        "description": "Backers say the legislation will improve delivery jobs and street safety. Amazon has threatened to pull its delivery hubs out of the city in response.",
+        "url": "https://www.huffpost.com/entry/new-york-delivery-protection-act-passes_n_6b24101fe4b0f4f0202e5466",
+        "published_at": "2026-12-17T21:22:18Z",
+        "summary": "Backers say the legislation will improve delivery jobs and street safety. Amazon has threatened to p"
+      },
+      {
+        "source": "Wired",
+        "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+        "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+        "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+        "published_at": "2026-12-17T21:19:42Z",
+        "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at th"
+      }
+    ],
+    "community": []
+  },
+  "papers": [],
+  "github_repos": [
+    {
+      "name": "mattpocock/skills",
+      "stars": 352023,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1242
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "stars": 73548,
+      "language": "HTML",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars_today": 1179
+    },
+    {
+      "name": "openai/plugins",
+      "stars": 11991,
+      "language": "JavaScript",
+      "description": "OpenAI Plugins",
+      "url": "https://github.com/openai/plugins",
+      "stars_today": 1117
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "stars": 3990,
+      "language": "TypeScript",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars_today": 768
+    },
+    {
+      "name": "commaai/openpilot",
+      "stars": 65831,
+      "language": "Python",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "url": "https://github.com/commaai/openpilot",
+      "stars_today": 715
+    }
+  ],
+  "hf_models": [],
+  "youtube_videos": [
+    {
+      "title": "Can GPT-6.3 Astra piece together shredded documents? We tested it out",
+      "channel": "NBC News",
+      "url": "https://www.youtube.com/watch?v=VMKci092Muc",
+      "published_at": "2026-12-18T01:57:15Z"
+    },
+    {
+      "title": "The New Era of Language Learning Has Just Begun",
+      "channel": "Olly Richards",
+      "url": "https://www.youtube.com/watch?v=HpSIXXNOuu4",
+      "published_at": "2026-12-18T15:45:34Z"
+    },
+    {
+      "title": "US states take AI giants to court over safety fears as US and China race for AI dominance | DW News",
+      "channel": "DW News",
+      "url": "https://www.youtube.com/watch?v=062trecpJwM",
+      "published_at": "2026-12-18T00:13:11Z"
+    }
+  ],
+  "jobs": [],
+  "ai_blogs": [
+    {
+      "source": "Google AI",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "source": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "source": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "source": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    }
+  ]
+}
